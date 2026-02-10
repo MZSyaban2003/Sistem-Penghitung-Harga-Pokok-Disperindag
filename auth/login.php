@@ -1,21 +1,23 @@
 <!DOCTYPE html>
-<html>
+<html lang="id">
 <head>
-    <title>Login</title>
+    <meta charset="UTF-8">
+    <title>Login User</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
 </head>
-<body>
+<body class="login-page">
 
-<h2>Login</h2>
+<div class="login-container">
+    <h2>Login</h2>
 
-<form action="login_process.php" method="POST">
-    <label>Username</label><br>
-    <input type="text" name="username" required><br><br>
-
-    <label>Password</label><br>
-    <input type="password" name="password" required><br><br>
-
-    <button type="submit">Login</button>
-</form>
+    <div class="login-box">
+        <form action="login_process.php" method="POST">
+            <input type="text" name="username" placeholder="Username" required>
+            <input type="password" name="password" placeholder="Password" required>
+            <button type="submit">Masuk</button>
+        </form>
+    </div>
+</div>
 
 </body>
 </html>

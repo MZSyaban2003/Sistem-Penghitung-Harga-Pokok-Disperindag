@@ -23,6 +23,61 @@ body {
   min-height: 100vh;
 }
 
+/* ================= LOGIN FORM ================= */
+.login-page {
+  min-height: 100vh;
+  background: linear-gradient(to right, #8ee05a, #c8e96b);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.login-container {
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    width: 350px;
+}
+
+.login-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.login-box {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 8px;
+    background: #e0e0e0;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 12px;
+    background: #b6e35a;
+    border: none;
+    border-radius: 8px;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.login-box button:hover {
+    background: #a4d94b;
+}
+
 /* ================= SIDEBAR ================= */
 .sidebar {
   width: 260px;
