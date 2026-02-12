@@ -125,16 +125,25 @@ body {
   padding: 15px 25px;
   font-size: 28px;
   font-weight: bold;
-  margin-left: 260px;
+
+  position: fixed;
+  top: 0;
+  left: 260px;       /* karena ada sidebar */
+  right: 0;
+  height: 60px;     /* penting: tinggi header */
+  z-index: 1000;
 }
+
 
 /* ================= CONTENT ================= */
 .content {
   margin-left: 260px;
+  margin-top: 60px;   /* sama dengan tinggi header */
   padding: 30px;
   background: #ffffff;
   flex: 1;
 }
+
 
 .content h1 {
   margin-top: 0;
@@ -297,4 +306,98 @@ body {
   padding: 10px 25px;
   border-radius: 10px;
   cursor: pointer;
+}
+
+/* RESET SEDERHANA */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+    background: #f5f6fa;
+    padding: 30px;
+}
+
+/* JUDUL */
+h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #000;
+    position: relative;
+    display: inline-block;
+    margin-bottom: 5px;
+}
+
+h1::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 4px;
+    background: #000000; /* garis ungu/biru seperti mockup */
+    margin-top: 4px;
+}
+
+.subtitle {
+    color: #555;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+/* GRID STATISTIK */
+.statistik {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+/* CARD UMUM */
+.stat-card,
+.card {
+    background: #e0e0e0;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.2s ease-in-out;
+}
+
+.stat-card:hover,
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+/* ANGKA */
+.stat-card h2,
+.card h2 {
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #000;
+}
+
+/* DESKRIPSI */
+.stat-card p,
+.card p {
+    font-size: 13px;
+    color: #444;
+}
+
+/* VARIASI WARNA (opsional, boleh dipakai atau tidak) */
+.stat-card.naik {
+    background: #ffe0e0;
+}
+
+.stat-card.turun {
+    background: #e0f0ff;
+}
+
+.stat-card.stabil {
+    background: #e0ffe6;
+}
+
+.stat-card.total {
+    background: #ededed;
 }

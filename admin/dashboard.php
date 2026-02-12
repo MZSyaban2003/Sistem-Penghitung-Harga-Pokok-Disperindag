@@ -46,17 +46,13 @@ $turun  = $status['turun']  ?? 0;
 $stabil = $status['stabil'] ?? 0;
 ?>
 
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Dashboard Admin</title>
-    <!-- <link rel="stylesheet" href="../assets/css/style.css"> -->
-</head>
-<body>
+<link rel="stylesheet" href="../assets/css/style.css">
 
 <div class="layout">
 
     <?php require_once '../includes/sidebar.php'; ?>
+
+    <div style="flex:1; display:flex; flex-direction:column;">
 
     <div class="main">
 
@@ -106,12 +102,16 @@ $stabil = $status['stabil'] ?? 0;
                 </div>
             </div>
 
+            <hr class="divider">
+
             <div class="chart-container">
                 <h3>Grafik Perubahan Harga</h3>
                 <canvas id="grafikHarga"></canvas>
             </div>
-
         </div>
+        <?php
+        require_once '../includes/footer.php';
+        ?>
     </div>
 </div>
 
@@ -121,12 +121,3 @@ const chartData = [<?= $naik ?>, <?= $turun ?>, <?= $stabil ?>];
 
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <script src="../assets/js/dashboard.js"></script>
-
-</body>
-</html>
-
-
-
-<?php
-require_once '../includes/footer.php';
-?>
